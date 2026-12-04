@@ -60,7 +60,7 @@ export const talks: Talk[] = [
     speaker: { en: 'Vitalii Alekask', uk: 'Віталій Алекаск' },
     initials: { en: 'VA', uk: 'ВА' },
     photo: 'alekask',
-    slides: 'agentic-workflow',
+    slides: 'vitalii-alekask-agentic-coding',
     repo: 'https://github.com/valekask/my-claudecode',
     topic: {
       en: 'Agentic workflow in frontend development',
