@@ -40,7 +40,7 @@ const mergedProps: Record<string, any> = merge(
       url: canonical,
       site_name: SITE?.name,
       images: [],
-      locale: Astro.currentLocale || 'en',
+      locale: Astro.currentLocale === 'uk' ? 'uk_UA' : 'en_US',
       type: 'website',
     },
     twitter: {

@@ -39,7 +39,7 @@ No longer offered (confirmed): graphic/web design and mobile app development, be
 Other constraints:
 - Bilingual (en/uk); content must stay in parity across locales.
 - Blog/portfolio enabled with 6 posts per page, RSS and sitemap.
-- The about-section stats ("10 years", "100+ projects", "1000+ feedbacks") are stale. Founding in 2004 means roughly 20 years, but the project and feedback counts are unconfirmed. Do not repeat or extend them without confirmation.
+- Years of experience count from 2004 (22 in 2026) and are hard-coded in the about stats and `meta.description`. Work has centred on three long-term customers for the past 10 years, so the "1000+ feedbacks" stat was replaced with "10+ years with our long-term customers" (temporary, until the planned redesign). "100+ projects" is confirmed as accurate enough for now (it includes many small mobile, landing page and web design projects). Do not repeat or extend them without confirmation.
 - The "Why Ukraine" section (national IT-export rankings) frames the company as a Ukraine-based outsourcer. Its fit with the 2025 Estonian re-establishment is not decided.
 
 ## Brand Commitments

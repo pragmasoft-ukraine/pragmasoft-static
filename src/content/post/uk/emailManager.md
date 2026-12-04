@@ -10,7 +10,7 @@ tags:
 
 *Використані технології:* UIKit, Custom Table View Control, Async Web Requests, JSON, Core Graphics Framework, Localization
 
-Додаток Email Manager для iPhone був розроблений як доповнення до веб-додатка для ПК "Email Manager":http://www.emailmanager.com/ ("http://www.emailmanager.com/":http://www.emailmanager.com/). Він дозволяє легко відстежувати статистику та керувати списками електронних листів з iPhone.
+Додаток Email Manager для iPhone був розроблений як доповнення до веб-додатка для ПК [Email Manager](http://www.emailmanager.com/) ([http://www.emailmanager.com/](http://www.emailmanager.com/)). Він дозволяє легко відстежувати статистику та керувати списками електронних листів з iPhone.
 
 Особлива увага була приділена покращенню часу завантаження та зменшенню трафіку, що досягається завдяки асинхронній обробці даних.
 

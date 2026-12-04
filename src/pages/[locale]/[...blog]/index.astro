@@ -30,11 +30,13 @@ const image = (await findImage(post.image)) as ImageMetadata | string | undefine
 const metadata = merge(
   {
     title: post.title,
-    description: post.excerpt,
+    description: post.excerpt || post.summary,
     robots: {
       index: blogPostRobots?.index,
       follow: blogPostRobots?.follow,
     },
+    // Small logos look poor in a large preview card, so they get the compact one.
+    ...(typeof image === 'object' && image.width < 600 ? { twitter: { cardType: 'summary' } } : {}),
     openGraph: {
       type: 'article',
       ...(image

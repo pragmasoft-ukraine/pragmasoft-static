@@ -8,7 +8,7 @@ tags:
 
 *Технології:* AndroidSDK
 
-"Vyke Technologies":http://www.vyke.com щойно випустила Android Mobile Client, розробка якого була здійснена Pragmasoft.
+[Vyke Technologies](http://www.vyke.com) щойно випустила Android Mobile Client, розробка якого була здійснена Pragmasoft.
 
 Цей додаток дозволяє здійснювати міжнародні дзвінки з Android телефону набагато дешевше. Він підтримує функції Vyke Callback та Callthrough. Щоб зателефонувати, відкрийте Android Mobile Client і виберіть номер, на який ви хочете зателефонувати. Натисніть "Call" в мобільному клієнті, і ваш телефон з'єднається з сервером Vyke через GPRS/EDGE/3G, щоб здійснити дзвінок. Таким чином, протягом кількох секунд ви з'єднаєтеся з абонентом.
 

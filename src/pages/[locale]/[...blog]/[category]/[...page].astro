@@ -24,6 +24,7 @@ const currentPage = page.currentPage ?? 1;
 
 const metadata = {
   title: `${t('category.meta.title')} '${category.title}' ${currentPage > 1 ? ` — ${t('pagination.page')} ${currentPage}` : ''}`,
+  description: `${t('category.description')} '${category.title}'${currentPage > 1 ? `, ${t('pagination.page').toLowerCase()} ${currentPage}` : ''}.`,
   robots: {
     index: blogCategoryRobots?.index,
     follow: blogCategoryRobots?.follow,
