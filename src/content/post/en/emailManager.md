@@ -10,7 +10,7 @@ tags:
 
 *Technologies used:* UIKit, Custom Table View Control, Async Web Requests, JSON, Core Graphics Framework, Localization
 
-Email manager iPhone app was designed as an add-on to a PC web app, "Email Manager":http://www.emailmanager.com/ ("http://www.emailmanager.com/":http://www.emailmanager.com/). It lets one easily track stats on and manage email mailing lists from one's iPhone.
+Email manager iPhone app was designed as an add-on to a PC web app, [Email Manager](http://www.emailmanager.com/) ([http://www.emailmanager.com/](http://www.emailmanager.com/)). It lets one easily track stats on and manage email mailing lists from one's iPhone.
 
 Special attention was given to improving loading times and decreasing the traffic, which is basically gained through asynchronous processing of data.
 

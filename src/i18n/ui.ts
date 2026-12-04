@@ -22,8 +22,10 @@ export const ui = {
 
     'tag.meta.title': 'Projects by tag',
     'tag.title': 'Tag',
+    'tag.description': 'Pragmasoft completed projects tagged',
 
     'category.meta.title': 'Category',
+    'category.description': 'Pragmasoft completed projects in the category',
 
     'pagination.page': 'Page',
     'pagination.prev': 'Newer projects',
@@ -31,7 +33,7 @@ export const ui = {
 
     'meta.title.default': 'Pragmasoft',
     'meta.title.template': '%s — Pragmasoft',
-    'meta.description': '🪁 Pragmasoft is a team of highly qualified specialists with 20 years of successful software development.',
+    'meta.description': '🪁 Pragmasoft is a team of highly qualified specialists with 22 years of successful software development.',
 
     'related.title': 'Related Projects',
     'related.all': 'View All Projects',
@@ -59,8 +61,10 @@ export const ui = {
 
     'tag.meta.title': 'Проєкти за тегом',
     'tag.title': 'Тег',
+    'tag.description': 'Завершені проєкти Прагмасофт за тегом',
 
     'category.meta.title': 'Категорія',
+    'category.description': 'Завершені проєкти Прагмасофт у категорії',
 
     'pagination.page': 'Сторінка',
     'pagination.prev': 'Новіші проєкти',
@@ -68,7 +72,7 @@ export const ui = {
 
     'meta.title.default': 'Прагмасофт',
     'meta.title.template': '%s — Прагмасофт',
-    'meta.description': '🪁 Прагмасофт — це команда висококваліфікованих спеціалістів із 20-річним стажем успішної розробки програмного забезпечення.',
+    'meta.description': '🪁 Прагмасофт — це команда висококваліфікованих спеціалістів із 22-річним стажем успішної розробки програмного забезпечення.',
 
     'related.title': 'Пов&#39;язані Проєкти',
     'related.all': 'Переглянути Всі Проєкти',

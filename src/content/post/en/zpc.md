@@ -13,9 +13,9 @@ The project is pure client side demo, based on rubix template, and using same bu
 
 It needs to display two tabs or subpages, both containing zoomable partition charts and filters.
 
-For features use "radial tree":http://bl.ocks.org/mbostock/4063550.
+For features use [radial tree](http://bl.ocks.org/mbostock/4063550).
 
-For test use "zoomable partition":http://mbostock.github.io/d3/talk/20111018/partition.html.
+For test use [zoomable partition](http://mbostock.github.io/d3/talk/20111018/partition.html).
 
 data should be static json, packaged with the app, long enough, about 500 records each.
 

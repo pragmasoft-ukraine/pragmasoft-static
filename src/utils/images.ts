@@ -81,13 +81,15 @@ export const adaptOpenGraphImages = async (
           alt: 'Placeholder alt',
           width: image?.width || defaultWidth,
           height: image?.height || defaultHeight,
+          // Some link-preview scrapers handle WebP poorly. JPEG sources stay JPEG; others may be transparent.
+          ...(resolvedImage.format === 'jpg' ? { format: 'jpg' } : {}),
         });
 
         if (typeof _image === 'object') {
           return {
             url: 'src' in _image && typeof _image.src === 'string' ? String(new URL(_image.src, astroSite)) : 'pepe',
-            width: 'width' in _image && typeof _image.width === 'number' ? _image.width : undefined,
-            height: 'height' in _image && typeof _image.height === 'number' ? _image.height : undefined,
+            width: Number(_image.attributes?.width) || undefined,
+            height: Number(_image.attributes?.height) || undefined,
           };
         }
         return {

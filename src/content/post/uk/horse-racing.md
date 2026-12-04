@@ -13,7 +13,7 @@ metadata:
 ---
 *Технології:* веб-дизайн, оптимізація UI, дизайн логотипу, XHTML/CSS.
 
-Horse Racing Nation є гарним прикладом дизайну спортивного сайту, який відповідає основним тенденціям, зазначеним у "Smashing magazine":http://www.smashingmagazine.com/2009/04/04/showcase-of-beautiful-sports-websites/  шоукейсі спортивних сайтів.
+Horse Racing Nation є гарним прикладом дизайну спортивного сайту, який відповідає основним тенденціям, зазначеним у [Smashing magazine](http://www.smashingmagazine.com/2009/04/04/showcase-of-beautiful-sports-websites/)  шоукейсі спортивних сайтів.
 
 Будь ласка, ознайомтесь з остаточним варіантом затвердженого дизайну:
 

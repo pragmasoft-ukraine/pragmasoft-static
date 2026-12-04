@@ -36,7 +36,7 @@ const weeks = [talks.filter((t) => sectionOf(t) === 0), talks.filter((t) => sect
   metadata={{
     title: c.metaTitle,
     description: c.metaDescription,
-    openGraph: { type: 'website' },
+    openGraph: { type: 'website', images: [{ url: `~/assets/images/og/conference-${locale}.jpg`, width: 1200, height: 628 }] },
   }}
 >
   <div class="strata">

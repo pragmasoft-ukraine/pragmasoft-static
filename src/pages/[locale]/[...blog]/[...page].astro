@@ -28,6 +28,7 @@ const t = useTranslations(Astro.currentLocale as Parameters<typeof useTranslatio
 
 const metadata = {
   title: `${t('blog.meta.title')}${currentPage > 1 ? ` — ${t('pagination.page')} ${currentPage}` : ''}`,
+  description: `${currentPage > 1 ? `${t('pagination.page')} ${currentPage}. ` : ''}${t('blog.description')}`,
   robots: {
     index: blogListRobots?.index && currentPage === 1,
     follow: blogListRobots?.follow,

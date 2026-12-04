@@ -14,7 +14,7 @@ tags:
 *Technologies:* JavaEE6 based and uses cloud technologies (AWS, EC2, DynamoDB, S3, CloudFront) for scalability and fault tolerance, as well of set of modern JavaEE APIs - JPA for persistence, EJB3 for business logic, CDI for dependency injection, JAX-RS for RESTful API, JCA connectors to integrate with 3rd party ticketing systems. 
 It uses Jboss AS 6 Appserver and MySQL database for persistent storage.
 
-The purpose of Ticket Gretchen application is to enable european customers to buy tickets for arbitrary events, museums, etc. through one consistent mobile user interface. Ticket Gretchen is now available "here":http://ticketgretchen.com/.
+The purpose of Ticket Gretchen application is to enable european customers to buy tickets for arbitrary events, museums, etc. through one consistent mobile user interface. Ticket Gretchen is now available [here](http://ticketgretchen.com/).
 
 The app has three main functional requirements:
 

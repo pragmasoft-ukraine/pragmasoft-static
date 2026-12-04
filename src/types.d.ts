@@ -21,6 +21,8 @@ export interface Post {
   title: string;
   /** Optional summary of post content. */
   excerpt?: string;
+  /** Plain-text beginning of the post body, used as a fallback meta description. */
+  summary?: string;
   /**  */
   image?: ImageMetadata | string;
 
