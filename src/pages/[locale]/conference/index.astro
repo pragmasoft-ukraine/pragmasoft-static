@@ -91,12 +91,26 @@ const weeks = [talks.filter((t) => sectionOf(t) === 0), talks.filter((t) => sect
                       <h3>{t.speaker[locale]}</h3>
                       <p class="topic">{t.topic[locale]}</p>
                       <p class="meta">{d.weekday} · <span class="nw">{c.timeLine}</span></p>
-                      {t.slides && slides[t.slides] && (
-                        <p class="slides">
-                          <a class="link" href={slides[t.slides]} target="_blank" rel="noopener">
-                            <Icon name="tabler:file-type-pdf" class="slides-icon" aria-hidden="true" />
-                            {c.slides}
-                          </a>
+                      {(t.slides || t.video || t.repo) && (
+                        <p class="materials">
+                          {t.slides && slides[t.slides] && (
+                            <a class="link" href={slides[t.slides]} target="_blank" rel="noopener">
+                              <Icon name="tabler:file-type-pdf" class="material-icon" aria-hidden="true" />
+                              {c.slides}
+                            </a>
+                          )}
+                          {t.video && (
+                            <a class="link" href={t.video} target="_blank" rel="noopener">
+                              <Icon name="tabler:brand-youtube" class="material-icon" aria-hidden="true" />
+                              {c.video}
+                            </a>
+                          )}
+                          {t.repo && (
+                            <a class="link" href={t.repo} target="_blank" rel="noopener">
+                              <Icon name="tabler:brand-github" class="material-icon" aria-hidden="true" />
+                              {c.repo}
+                            </a>
+                          )}
                         </p>
                       )}
                     </div>
@@ -276,9 +290,9 @@ const weeks = [talks.filter((t) => sectionOf(t) === 0), talks.filter((t) => sect
   .strata .topic { font-size: 1.1875rem; line-height: 1.35; margin: 0.5rem 0 0; max-width: 40rem; text-wrap: pretty; }
   .strata .meta { margin: 0.6rem 0 0; font-size: 0.9375rem; font-weight: 400; }
   .strata .nw { white-space: nowrap; }
-  .strata .slides { margin: 0.6rem 0 0; }
-  .strata .slides .link { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 400; font-size: 1rem; }
-  .strata .slides-icon { width: 1.25rem; height: 1.25rem; flex: none; }
+  .strata .materials { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin: 0.6rem 0 0; }
+  .strata .materials .link { display: inline-flex; align-items: center; gap: 0.35rem; font-weight: 400; font-size: 1rem; }
+  .strata .material-icon { width: 1.25rem; height: 1.25rem; flex: none; }
   .strata .who { padding-top: 0.15rem; }
   .strata .who > * { transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1); }
   .strata .day { transition: translate 300ms cubic-bezier(0.22, 1, 0.36, 1); }
