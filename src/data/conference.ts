@@ -27,6 +27,10 @@ export interface Talk {
   photo?: string;
   /** File name (without .pdf) of the slide deck in src/assets/files. */
   slides?: string;
+  /** URL of the talk recording. */
+  video?: string;
+  /** URL of the speaker's GitHub repository for the talk. */
+  repo?: string;
 }
 
 export const talks: Talk[] = [
@@ -36,6 +40,7 @@ export const talks: Talk[] = [
     initials: { en: 'VK', uk: 'ВК' },
     photo: 'kozliakov',
     slides: 'volodymyr-kozliakov-2026-agents-do-the-work-gates-check-i-decide',
+    video: 'https://www.youtube.com/watch?v=l7pPlHBxLEU',
     topic: {
       en: 'Agents Do the Work, Gates Check It, I Decide: Running AI Coding Agents with Real Guardrails',
       uk: 'Агенти працюють, гейти перевіряють, я вирішую: AI-агенти для коду з реальними запобіжниками',
@@ -47,6 +52,7 @@ export const talks: Talk[] = [
     initials: { en: 'MZ', uk: 'МЗ' },
     photo: 'zemnytskyi-mykyta',
     slides: 'lsp-in-claude-code',
+    video: 'https://youtu.be/YykF97TlP7E',
     topic: { en: 'LSP in Claude Code', uk: 'LSP в Claude Code' },
   },
   {
@@ -55,6 +61,7 @@ export const talks: Talk[] = [
     initials: { en: 'VA', uk: 'ВА' },
     photo: 'alekask',
     slides: 'agentic-workflow',
+    repo: 'https://github.com/valekask/my-claudecode',
     topic: {
       en: 'Agentic workflow in frontend development',
       uk: 'Агентний робочий процес у фронтенд-розробці',
@@ -75,6 +82,7 @@ export const talks: Talk[] = [
     speaker: { en: 'Denys Liubov', uk: 'Денис Любов' },
     initials: { en: 'DL', uk: 'ДЛ' },
     photo: 'liubov',
+    slides: 'denys-lyubov-big-tasks-with-ai',
     topic: {
       en: 'Big Tasks with AI: Context Is Short-Term Memory, Files Are Long-Term',
       uk: 'Великі завдання з AI: контекст — це короткочасна пам’ять, файли — довготривала',
@@ -92,6 +100,7 @@ export const talks: Talk[] = [
     speaker: { en: 'Pavlo Romanenko', uk: 'Павло Романенко' },
     initials: { en: 'PR', uk: 'ПР' },
     photo: 'romanenko',
+    slides: 'pavlo-romanenko-self-healing-ci',
     topic: {
       en: 'Self-healing continuous integration environment',
       uk: 'Самовідновлюване середовище безперервної інтеграції',
@@ -134,6 +143,8 @@ export const copy = {
     weeks: ['27 November – 11 December', '16 – 30 December'],
     timeLine: '16:00 Kyiv · 14:00 UTC',
     slides: 'Slides (PDF)',
+    video: 'Video',
+    repo: 'GitHub',
     joinMeet: 'Join on Google Meet',
     portraitAlt: 'Portrait placeholder for',
     closeTitle: 'Keep all nine dates',
@@ -158,6 +169,8 @@ export const copy = {
     weeks: ['27 листопада – 11 грудня', '16 – 30 грудня'],
     timeLine: '16:00 Київ · 14:00 UTC',
     slides: 'Слайди (PDF)',
+    video: 'Відео',
+    repo: 'GitHub',
     joinMeet: 'Приєднатися в Google Meet',
     portraitAlt: 'Заглушка портрета:',
     closeTitle: 'Збережіть усі дев’ять дат',
