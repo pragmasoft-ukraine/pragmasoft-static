@@ -61,10 +61,11 @@ export const talks: Talk[] = [
     initials: { en: 'VA', uk: 'ВА' },
     photo: 'alekask',
     slides: 'vitalii-alekask-agentic-coding',
+    video: 'https://youtu.be/iU_P9Sk5aoE',
     repo: 'https://github.com/valekask/my-claudecode',
     topic: {
-      en: 'Agentic workflow in frontend development',
-      uk: 'Агентний робочий процес у фронтенд-розробці',
+      en: 'Agentic coding: structured workflow for coding with AI agents. Late 2026',
+      uk: 'Агентне програмування: структурований робочий процес для роботи з AI-агентами. Кінець 2026',
     },
   },
   {
@@ -72,6 +73,7 @@ export const talks: Talk[] = [
     speaker: { en: 'Andrii Kulikov', uk: 'Андрій Куліков' },
     initials: { en: 'AK', uk: 'АК' },
     photo: 'kulikov',
+    slides: 'andrii-kulikov-qa-eval-with-promptfoo',
     topic: {
       en: 'How to Test AI: Evals in Practice on a QA Skill',
       uk: 'Як тестувати ШІ: evals на практиці на прикладі QA-скіла',
@@ -121,6 +123,7 @@ export const talks: Talk[] = [
     speaker: { en: 'Dmytro Zemnytskyi', uk: 'Дмитро Земницький' },
     initials: { en: 'DZ', uk: 'ДЗ' },
     photo: 'zemnytskyi-dmytro',
+    repo: 'https://github.com/pragmasoft-ukraine/sandbox-environment-template',
     topic: {
       en: 'Sandboxes for secure agentic development',
       uk: 'Пісочниці для безпечної агентної розробки',
@@ -218,8 +221,8 @@ const VTIMEZONE = [
 export const toIcs = (locale: Locale): string => {
   const c = copy[locale];
   // Bump STAMP and SEQUENCE together whenever the schedule changes, so calendar apps take the update.
-  const stamp = '20261126T000000Z';
-  const sequence = 1;
+  const stamp = '20261205T000000Z';
+  const sequence = 2;
   const pad = (n: number) => String(n).padStart(2, '0');
   const esc = (s: string) => s.replace(/([\\;,])/g, '\\$1').replace(/\n/g, '\\n');
   const local = (date: string, minutes: number) =>
