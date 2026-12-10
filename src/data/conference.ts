@@ -74,6 +74,7 @@ export const talks: Talk[] = [
     initials: { en: 'AK', uk: 'АК' },
     photo: 'kulikov',
     slides: 'andrii-kulikov-qa-eval-with-promptfoo',
+    video: 'https://youtu.be/jsCCL68_b0E',
     topic: {
       en: 'How to Test AI: Evals in Practice on a QA Skill',
       uk: 'Як тестувати ШІ: evals на практиці на прикладі QA-скіла',
