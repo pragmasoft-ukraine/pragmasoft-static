@@ -86,6 +86,7 @@ export const talks: Talk[] = [
     initials: { en: 'DL', uk: 'ДЛ' },
     photo: 'liubov',
     slides: 'denys-lyubov-big-tasks-with-ai',
+    video: 'https://youtu.be/VN7Scfiudio',
     topic: {
       en: 'Big Tasks with AI: Context Is Short-Term Memory, Files Are Long-Term',
       uk: 'Великі завдання з AI: контекст — це короткочасна пам’ять, файли — довготривала',
@@ -96,7 +97,11 @@ export const talks: Talk[] = [
     speaker: { en: 'Oleksandr Neklesa', uk: 'Олександр Неклеса' },
     initials: { en: 'ON', uk: 'ОН' },
     photo: 'neklesa',
-    topic: { en: 'Ultracode tool', uk: 'Інструмент Ultracode' },
+    slides: 'alexander-neklesa-ultracode-and-workflows-in-claude-code',
+    topic: {
+      en: 'Ultracode and workflows in Claude Code',
+      uk: 'Ultracode та workflows у Claude Code',
+    },
   },
   {
     date: '2026-12-18',
