@@ -98,6 +98,7 @@ export const talks: Talk[] = [
     initials: { en: 'ON', uk: 'ОН' },
     photo: 'neklesa',
     slides: 'alexander-neklesa-ultracode-and-workflows-in-claude-code',
+    video: 'https://youtu.be/Zu1qJ0GMwzI',
     topic: {
       en: 'Ultracode and workflows in Claude Code',
       uk: 'Ultracode та workflows у Claude Code',
