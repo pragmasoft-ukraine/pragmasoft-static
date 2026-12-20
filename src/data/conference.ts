@@ -110,6 +110,8 @@ export const talks: Talk[] = [
     initials: { en: 'PR', uk: 'ПР' },
     photo: 'romanenko',
     slides: 'pavlo-romanenko-self-healing-ci',
+    video: 'https://www.youtube.com/watch?v=Gkf5hxAG1U4',
+    repo: 'https://github.com/RomanenkoStud/personal-blog',
     topic: {
       en: 'Self-healing continuous integration environment',
       uk: 'Самовідновлюване середовище безперервної інтеграції',
