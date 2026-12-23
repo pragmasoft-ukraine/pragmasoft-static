@@ -120,6 +120,7 @@ export const talks: Talk[] = [
     speaker: { en: 'Oleh Novoselov', uk: 'Олег Новоселов' },
     initials: { en: 'ON', uk: 'ОН' },
     photo: 'novoselov',
+    slides: 'oleg-novoselov-archunit-architectural-guardrails-for-agents',
     topic: {
       en: 'ArchUnit - Architectural guardrails for agents',
       uk: 'ArchUnit — архітектурні запобіжники для агентів',
