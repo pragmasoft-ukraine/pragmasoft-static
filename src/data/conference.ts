@@ -123,6 +123,7 @@ export const talks: Talk[] = [
     initials: { en: 'ON', uk: 'ОН' },
     photo: 'novoselov',
     slides: 'oleg-novoselov-archunit-architectural-guardrails-for-agents',
+    video: 'https://youtu.be/zKxUBrUio2Y',
     topic: {
       en: 'ArchUnit - Architectural guardrails for agents',
       uk: 'ArchUnit — архітектурні запобіжники для агентів',
@@ -133,6 +134,7 @@ export const talks: Talk[] = [
     speaker: { en: 'Dmytro Zemnytskyi', uk: 'Дмитро Земницький' },
     initials: { en: 'DZ', uk: 'ДЗ' },
     photo: 'zemnytskyi-dmytro',
+    slides: 'dmytro-zemnytskyi-sandboxes-for-ai-agents-dark',
     repo: 'https://github.com/pragmasoft-ukraine/sandbox-environment-template',
     topic: {
       en: 'Sandboxes for secure agentic development',
