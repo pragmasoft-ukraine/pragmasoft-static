@@ -8,7 +8,7 @@ export type Locale = 'en' | 'uk';
 export const GOOGLE_CALENDAR_ID = 'e4a3441f62a168a2a3581dffcd7fed1a677e6e42195555565191b6d0f7e3ae01@group.calendar.google.com';
 
 /** One Google Meet room for every talk. */
-export const MEET_URL = 'https://meet.google.com/gvh-mfse-wga';
+export const MEET_URL = 'https://meet.google.com/dfi-byqw-wbw';
 /** Public page of the conference, used as the event URL in the .ics file. */
 export const PAGE_URL = 'https://pragmasoft.dev/en/conference/';
 /** Every talk runs 16:00–17:00 Kyiv time (EET, UTC+2 in winter). */
@@ -233,8 +233,8 @@ const VTIMEZONE = [
 export const toIcs = (locale: Locale): string => {
   const c = copy[locale];
   // Bump STAMP and SEQUENCE together whenever the schedule changes, so calendar apps take the update.
-  const stamp = '20261205T000000Z';
-  const sequence = 2;
+  const stamp = '20261229T000000Z';
+  const sequence = 3;
   const pad = (n: number) => String(n).padStart(2, '0');
   const esc = (s: string) => s.replace(/([\\;,])/g, '\\$1').replace(/\n/g, '\\n');
   const local = (date: string, minutes: number) =>

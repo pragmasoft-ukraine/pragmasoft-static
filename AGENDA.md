@@ -2,7 +2,7 @@
 
 **Online conference held by Pragmasoft OU**  
 **Dates:** November 27 – December 30, 2026  
-**Location:** https://meet.google.com/gvh-mfse-wga
+**Location:** https://meet.google.com/dfi-byqw-wbw
 
 ## Agenda
 
