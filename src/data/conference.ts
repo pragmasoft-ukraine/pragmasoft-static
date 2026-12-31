@@ -135,6 +135,7 @@ export const talks: Talk[] = [
     initials: { en: 'DZ', uk: 'ДЗ' },
     photo: 'zemnytskyi-dmytro',
     slides: 'dmytro-zemnytskyi-sandboxes-for-ai-agents-dark',
+    video: 'https://youtu.be/V1uSedDksVM',
     repo: 'https://github.com/pragmasoft-ukraine/sandbox-environment-template',
     topic: {
       en: 'Sandboxes for secure agentic development',
